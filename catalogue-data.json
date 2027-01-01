@@ -1,0 +1,187 @@
+{
+  "products": [
+    {
+      "e": "🤖",
+      "n": "AI Assistant Pro",
+      "p": "10 000 Ar",
+      "l": "https://example.com/product/ai-assistant-pro",
+      "s": "Disponible"
+    },
+    {
+      "e": "🎨",
+      "n": "Design Pro",
+      "p": "8 000 Ar",
+      "l": "https://example.com/product/design-pro",
+      "s": "Disponible"
+    },
+    {
+      "e": "🎥",
+      "n": "Video Editor Pro",
+      "p": "15 000 Ar",
+      "l": "https://example.com/product/video-editor-pro",
+      "s": "Disponible"
+    },
+    {
+      "e": "📺",
+      "n": "Streaming Plus",
+      "p": "12 000 Ar",
+      "l": "https://example.com/product/streaming-plus",
+      "s": "Disponible"
+    },
+    {
+      "e": "🎵",
+      "n": "Music Premium",
+      "p": "9 000 Ar",
+      "l": "https://example.com/product/music-premium",
+      "s": "Disponible"
+    },
+    {
+      "e": "💼",
+      "n": "Office Suite",
+      "p": "20 000 Ar",
+      "l": "https://example.com/product/office-suite",
+      "s": "Disponible"
+    },
+    {
+      "e": "☁️",
+      "n": "Cloud Storage 200 Go",
+      "p": "18 000 Ar",
+      "l": "https://example.com/product/cloud-storage",
+      "s": "Disponible"
+    },
+    {
+      "e": "🔒",
+      "n": "VPN Secure",
+      "p": "7 000 Ar",
+      "l": "https://example.com/product/vpn-secure",
+      "s": "Disponible"
+    },
+    {
+      "e": "🎓",
+      "n": "Online Course",
+      "p": "25 000 Ar",
+      "l": "https://example.com/product/online-course",
+      "s": "Disponible"
+    },
+    {
+      "e": "📣",
+      "n": "Social Ads Starter",
+      "p": "30 000 Ar",
+      "l": "https://example.com/product/social-ads",
+      "s": "Disponible"
+    },
+    {
+      "e": "🎮",
+      "n": "Gaming Pass",
+      "p": "14 000 Ar",
+      "l": "https://example.com/product/gaming-pass",
+      "s": "Disponible"
+    },
+    {
+      "e": "📦",
+      "n": "Other Service",
+      "p": "5 000 Ar",
+      "l": "https://example.com/product/other-service",
+      "s": "Disponible"
+    }
+  ],
+  "details": [
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    },
+    {
+      "d": "1 mois",
+      "t": "Exemple — remplacez par vos conditions",
+      "f": [
+        "Produit exemple du template open source.",
+        "Remplacez ce catalogue par vos propres produits, prix et liens."
+      ]
+    }
+  ],
+  "note": "Example data — replace with your own catalogue."
+}

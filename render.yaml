@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: universal-hub-bot
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node bot.cjs
+    envVars:
+      - key: GRAPH_VERSION
+        value: v23.0
+      - key: PHONE_NUMBER_ID
+        value: "REPLACE_WITH_YOUR_PHONE_NUMBER_ID"
+      - key: ACCESS_TOKEN
+        sync: false
+      - key: APP_SECRET
+        sync: false
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: HOURS_INFO
+        value: "08h-20h, 7j/7"

@@ -1,0 +1,41 @@
+# Universal Hub Bot — Cloudflare Workers (plan gratuit)
+# Déploiement : npx wrangler deploy   (voir MIGRATION.md)
+name = "universal-hub-bot"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+
+# Assets statiques : catalogue.html, catalogue-data.json, privacy.html,
+# icon.png, manifest.webmanifest, sw.js (dossier public/)
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# Le Worker traite d'abord /webhook, /messenger et /dashboard ; le reste = fichiers statiques
+run_worker_first = ["/webhook", "/messenger", "/dashboard", "/prospection", "/prospection/manifest.webmanifest", "/crm"]
+
+# KV : langue choisie par client + journal utilisateurs du dashboard
+# Créer le namespace puis remplacer l'id ci-dessous :
+#   npx wrangler kv namespace create BOT_KV
+[[kv_namespaces]]
+binding = "BOT_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[triggers]
+crons = ["*/15 * * * *"] # 1 trigger (limite gratuit 5/compte) -> dispatch EAT: 06:00,06:30,08:00,09:00,10:00,11:30,14:00,15:30,19:45,20:15 + hebdo/mensuel
+
+[vars]
+# URL publique du Worker (pour le bouton Catalogue web dans WhatsApp).
+# Mettre à jour après le 1er déploiement avec l'URL *.workers.dev obtenue,
+# puis redéployer.
+PUBLIC_BASE_URL = "https://universal-hub-bot.your-account.workers.dev"
+GRAPH_VERSION = "v21.0"
+# PHONE_NUMBER_ID, PRICE_INFO, HOURS_INFO : vars non secrètes possibles ici,
+# ou secrets (voir MIGRATION.md). Ne JAMAIS mettre de secret dans ce fichier.
+
+# Secrets à créer avec : npx wrangler secret put <NOM>
+#   ACCESS_TOKEN, APP_SECRET, VERIFY_TOKEN, PHONE_NUMBER_ID, DASHBOARD_KEY
+#   PAGE_ACCESS_TOKEN (canal Messenger, token de la Page Facebook)
+#   Alertes/rapports (optionnel) : ALERT_WEBHOOK_URL, ou RESEND_API_KEY + ALERT_EMAIL_FROM + ALERT_EMAIL_TO
+#   (optionnel plus tard : AI_API_KEY, AI_MODEL, AI_BASE_URL)
+
+# Prospecting Bot (optionnel) : BRAVE_SEARCH_API_KEY (recherche web officielle),
+# RESEND_API_KEY + PROSP_EMAIL_FROM (envoi e-mails validés uniquement)

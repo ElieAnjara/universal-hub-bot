@@ -1,0 +1,4 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalogue — Universal Hub Bot (exemple)</title><style>body{font-family:system-ui;margin:24px;background:#0b1220;color:#eef}.card{background:#16213a;border-radius:12px;padding:16px;margin:12px 0}a{color:#7dd3fc}</style></head>
+<body><h1>🌐 Catalogue exemple</h1><p>Remplacez ces produits exemple par les vôtres dans <code>products.example.json</code> / <code>catalogue-data.json</code>.</p><div id="list"></div>
+<script>fetch('catalogue-data.json').then(r=>r.json()).then(d=>{document.getElementById('list').innerHTML=d.products.map(p=>`<div class="card"><b>${p.e} ${p.n}</b> — ${p.p}<br><a href="${p.l}">${p.l}</a></div>`).join('')})</script></body></html>

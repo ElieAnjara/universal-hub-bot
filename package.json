@@ -1,0 +1,13 @@
+{
+  "name": "universal-hub-bot",
+  "version": "1.0.0",
+  "description": "Multilingual WhatsApp + Messenger sales bot template with dashboard and web catalogue (Cloudflare Workers / Netlify).",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node bot.cjs",
+    "build:worker": "node cloudflare/build-worker.mjs",
+    "test": "node cloudflare/build-worker.mjs && for t in cloudflare/test/*.mjs; do node \"$t\" || exit 1; done"
+  },
+  "dependencies": { "@netlify/blobs": "^8.2.0" }
+}
